@@ -4,7 +4,7 @@ A practice-data demo of a lead-to-deal funnel: MailerLite for capture, Calendly 
 
 ## Read this first
 
-This is a demo build. The 20 contacts and deals imported into HubSpot are practice records, not client data, and the dollar amounts are practice figures. One more deal was created by the Zapier integration on July 14, 2026 (HubSpot shows its record source as Integration, detail Zapier). Screenshots are from July 2026. The HubSpot pipeline has been reworked since then, so stage names in the live account no longer match the images.
+This is a demo build. The 20 contacts and deals imported into HubSpot are practice records, not client data, and the dollar amounts are practice figures. One more deal was created by the Zapier integration on July 14, 2026 (HubSpot shows its record source as Integration, detail Zapier). Most screenshots are from July 2026. The HubSpot pipeline has been reworked since then, so stage names in the live account no longer match the images.
 
 ## What it does
 
@@ -49,3 +49,35 @@ Win rate: 50% (3 won, 3 lost). Average cycle time for Closed Lost deals: 8.2 day
 - docs/sheets-formulas.md: every formula in the reporting sheet
 - docs/data-integrity-note.md: the cycle-time decision
 - assets/: screenshots, with names covered
+
+## Screenshots
+
+### Reporting sheet
+
+![Funnel Summary tab](assets/funnel-summary-sheet.png)
+
+Funnel Summary tab: deal count, share of deals and pipeline value for each of the 7 stages. 21 deals, $44,100 total, 50% win rate.
+
+![Cycle Time and Show-Up tab](assets/cycle-time-sheet.png)
+
+Cycle Time & Show-Up tab: Closed Lost averages 8.2 days. Closed Won is left out on purpose, see docs/data-integrity-note.md. The 90.5% show-up rate is over all 21 deals.
+
+### HubSpot
+
+![HubSpot pipeline board, July 2026](assets/hubspot-pipeline-july-2026.png)
+
+HubSpot pipeline board, July 2026 snapshot: 21 deals across 7 stages, names covered. The account's stages have been renamed since.
+
+![HubSpot record source for the Zapier-created deal](assets/hubspot-record-source-zapier.png)
+
+HubSpot properties for the deal created by the Zapier integration on July 14, 2026. Record source: Integration. Detail: Zapier.
+
+### Automation
+
+![Zapier Calendly to HubSpot Zap](assets/zapier-draft-4-steps.png)
+
+The Calendly-HubSpot Zap: 4 steps configured, status Draft.
+
+![MailerLite Email 1 stats](assets/mailerlite-automation-stats.png)
+
+Email 1 of the MailerLite automation, Welcome - Audit Delivery: 7 completed, 0 unsubscribed, 28.57% open rate, 28.57% click rate.
